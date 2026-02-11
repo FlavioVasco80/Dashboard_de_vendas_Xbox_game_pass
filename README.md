@@ -34,4 +34,13 @@ Para garantir a integridade dos dados e uma boa experiência de usuário (UX), o
 
 **ORIENTAÇÃO E CRÉDITO** 
 
-**Projeto realizado sob orientação do professor Felipe Aguiar na plataforma DIO.**
+**Projeto realizado sob orientação do professor Felipe Aguiar na plataforma DIO.** 
+
+
+![IMG_20260211_160457418](https://github.com/user-attachments/assets/e564b211-218c-43ad-9f33-e08e2f998004) 
+
+![Imagem reeditada](https://github.com/user-attachments/assets/87bacd1f-ac4e-4ac7-a1b7-7fef7b47a8a8)
+
+
+![IMG_20260211_160628125_PORTRAIT](https://github.com/user-attachments/assets/24c75b69-1955-49de-b421-30c88cc84757)
+
